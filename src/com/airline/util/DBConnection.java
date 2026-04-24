@@ -15,8 +15,8 @@ public class DBConnection {
 
     // Database configuration
     private static final String URL = "jdbc:mysql://localhost:3306/airline_reservation?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Kolkata";
-    private static final String USER = "root";
-    private static final String PASSWORD = "java@123";
+    private static final String USER = " ";
+    private static final String PASSWORD = " ";
 
     private static Connection connection;
     private static String lastError = null;
@@ -27,8 +27,6 @@ public class DBConnection {
     /**
      * Returns a singleton database connection. Creates a new one if it doesn't exist
      * or if the existing one is closed.
-     *
-     * Callers should NOT close this connection — it is shared across the app.
      */
     public static Connection getConnection() throws SQLException {
         try {
